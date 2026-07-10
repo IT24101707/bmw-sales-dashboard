@@ -1,45 +1,108 @@
-# BMW Sales & Market Analysis Dashboard
+# 🚗 BMW Sales & Market Analysis Dashboard
 
-A multi-part data analysis project exploring BMW's public sample sales data and real stock market performance — built to demonstrate business analyst skills: data acquisition (both static datasets and live APIs), cleaning, aggregation, and interactive dashboard design.
+A multi-part data analysis project exploring BMW's public sample sales data and real stock market performance — built to demonstrate Business Analyst skills in data acquisition (static datasets & live APIs), data cleaning, aggregation, analysis, and interactive dashboard design.
 
-## What's in this project
+---
 
-This project has **two independent analyses**, kept separate because they use genuinely different kinds of data:
+## 📌 What's in this project
 
-### 1. Unit Sales Analysis (2019–2023)
-An interactive dashboard exploring a public Kaggle-derived sample dataset of BMW unit sales — by model, country, sales channel, and year.
+This repository contains **two independent analyses**, kept separate because they use different types of data sources.
 
-- `bmw_dashboard_acura_style.html` — interactive dashboard with clickable model tabs, year/channel/country filters (fully combinable), a real-geography world map, and vehicle reference photos for most models
-- `bmw_sales.csv` — the raw dataset (5,000 records)
-- `fetch_data.py` / `analyze.py` — Python scripts to pull and summarize the data
+---
 
-**Important:** this dataset is a **public practice/sample dataset**, not BMW's real internal sales figures. It's used here to demonstrate analysis and dashboard-building skills.
+## 📊 1. Unit Sales Analysis (2019–2023)
 
-### 2. Stock Performance Analysis (Real Market Data)
-A dashboard built on **genuine, real-time data** — BMW AG's stock price (BMW.DE, Frankfurt/XETRA), pulled live from the Alpha Vantage API.
+An interactive dashboard exploring a public Kaggle-derived sample dataset of BMW unit sales by model, country, sales channel, and year.
 
-- `bmw_stock_dashboard.html` — price trend, volume, volatility, best/worst trading days
-- `bmw_stock_prices.csv` — 100 days of real OHLCV data
-- `fetch_stock_data.py` — Python script that pulls live data from Alpha Vantage
+### 📁 Files
+- 📄 `bmw_dashboard_acura_style.html` – Interactive dashboard with:
+  - 🚘 Clickable model tabs
+  - 📅 Year filter
+  - 🌍 Country filter
+  - 🛒 Sales channel filter
+  - 🗺️ Real-world geographic map
+  - 📸 Vehicle reference photos
+- 📄 `bmw_sales.csv` – Raw dataset (5,000 records)
+- 🐍 `fetch_data.py` – Data collection script
+- 🐍 `analyze.py` – Data analysis & summary script
 
-**Note:** Alpha Vantage's free tier doesn't provide fundamental data (market cap, revenue, P/E) for this international listing — only price/volume history, which is what's shown.
+> **⚠️ Note:** This is a **public practice/sample dataset**, **not BMW's official internal sales data**. It is used purely to demonstrate dashboard development and data analysis skills.
 
-## Why two separate dashboards instead of one
+---
 
-Mixing a synthetic practice dataset with real stock market data in a single dashboard risked misrepresenting which numbers are "real" and which are for demonstration purposes. Keeping them clearly separated — and labeling each dashboard honestly — was a deliberate choice, consistent with how a Business Analyst should handle mixed-quality data sources in a real deliverable.
+## 📈 2. Stock Performance Analysis (Real Market Data)
 
-## Key features demonstrated
+A dashboard built using **live market data** from **BMW AG (BMW.DE – Frankfurt/XETRA)** via the Alpha Vantage API.
 
-- API integration (Alpha Vantage) with rate-limit handling and data-quality checks (detecting flat/illiquid stock data and falling back to a better data source)
-- Client-side interactive filtering (model, year, channel, country — fully combinable) built in vanilla JavaScript
-- Real-geography mapping using actual map projection (not just placeholder icons)
-- Transparent handling of data limitations throughout (documented directly in each dashboard, not hidden)
+### 📁 Files
+- 📄 `bmw_stock_dashboard.html` – Interactive stock dashboard
+- 📄 `bmw_stock_prices.csv` – 100 days of real OHLCV market data
+- 🐍 `fetch_stock_data.py` – Live data retrieval script
 
-## Tools used
+### 📊 Dashboard Features
+- 📉 Price trend
+- 📊 Trading volume
+- 📈 Volatility analysis
+- 🟢 Best trading days
+- 🔴 Worst trading days
 
-Python (`requests`, `pandas`), Alpha Vantage API, HTML/CSS/JavaScript (SVG-based charts, no external chart libraries)
+> **ℹ️ Note:** Alpha Vantage's free API does not provide company fundamentals (Market Cap, Revenue, P/E Ratio) for this international listing, so this dashboard focuses on historical price and volume data.
 
-## Notes
+---
 
-- Vehicle reference photos are used for illustration purposes only.
-- API credentials (`.env` file) are excluded from this repo — you'll need your own free Alpha Vantage API key to re-run `fetch_stock_data.py`.
+## 💡 Why Two Separate Dashboards?
+
+Combining a **sample sales dataset** with **real stock market data** in one dashboard could mislead users regarding which figures are authentic.
+
+Keeping them separate ensures:
+
+- ✅ Data transparency
+- ✅ Clear distinction between sample and live data
+- ✅ Honest reporting practices
+- ✅ Better Business Analyst documentation standards
+
+---
+
+## ✨ Key Features Demonstrated
+
+- 🔌 API integration using Alpha Vantage
+- ⚡ Rate-limit handling
+- 🧹 Data cleaning & validation
+- 📊 Interactive filtering (Model, Year, Country, Sales Channel)
+- 🗺️ Real-world geographic visualization
+- 📉 SVG-based interactive charts
+- 📑 Transparent documentation of data limitations
+
+---
+
+## 🛠️ Tools & Technologies
+
+- 🐍 Python
+- 📊 Pandas
+- 🌐 Requests
+- 🔗 Alpha Vantage API
+- 🌍 HTML5
+- 🎨 CSS3
+- ⚙️ Vanilla JavaScript
+- 📈 SVG Charts
+
+---
+
+## 📝 Notes
+
+- 🚘 Vehicle reference photos are included for illustration purposes only.
+- 🔑 API credentials (`.env`) are excluded from this repository.
+- 🆓 You'll need your own free Alpha Vantage API key to run `fetch_stock_data.py`.
+
+---
+
+## 🎯 Purpose
+
+This project was created to demonstrate practical Business Analyst and Data Analytics skills, including:
+
+- 📥 Data acquisition
+- 🧹 Data preparation
+- 📊 Dashboard development
+- 📈 Business insight generation
+- 📑 Transparent reporting
+- 💻 Front-end dashboard implementation
