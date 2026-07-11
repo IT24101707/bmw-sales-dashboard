@@ -53,10 +53,10 @@ The dataset is included solely for demonstrating dashboard development, interact
 
 | 📄 File | 📌 Description |
 |---------|----------------|
-| `bmw_dashboard_acura_style.html` | Interactive dashboard (runs in any modern web browser) |
-| `bmw_sales.csv` | Raw sales dataset |
-| `fetch_data.py` | Dataset download script |
-| `analyze.py` | Data analysis and summary statistics |
+|[bmw_dashboard_acura_style.html](bmw_dashboard_acura_style.html) | Interactive dashboard  |
+|[bmw_sales.csv](bmw_sales.csv) | Raw sales dataset | |
+|[fetch_data.py](fetch_data.py) | Dataset download script  |
+|[analyze.py](analyze.py) | Analysis script  |
 
 ---
 
